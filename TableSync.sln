@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TableSync", "TableSync\TableSync.csproj", "{0C31DE8C-7B4F-485D-B887-7A0F808A5E80}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0C31DE8C-7B4F-485D-B887-7A0F808A5E80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C31DE8C-7B4F-485D-B887-7A0F808A5E80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C31DE8C-7B4F-485D-B887-7A0F808A5E80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C31DE8C-7B4F-485D-B887-7A0F808A5E80}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9E1A473D-9E4E-4C8F-B1D0-34D21CF2625A}
+	EndGlobalSection
+EndGlobal
